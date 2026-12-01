@@ -13,10 +13,6 @@ We also strive to deliver tangible impact through development of open-source sof
 
 ---
 
-## Mentoring philosophy: foster growth mindset
-
----
-
 ## Research themes
 
 ### 1. Battery data extraction through automated literature mining
@@ -27,11 +23,11 @@ We also strive to deliver tangible impact through development of open-source sof
 
 ---
 
-### 3. AI-accelerated materials discovery for next-generation batteries
+### 3. Foundation models for next-generation batteries
 
 ---
 
-### 4. Multiscale modeling for unraveling interfacial and interphasial phenomena
+### 4. Multiscale modeling for investigating interfacial and interphasial phenomena
 
 ---
 
@@ -44,7 +40,15 @@ Refer [Software](software) page for implementation of some of our research proje
 
 ---
 
-## Collaborative projects
+## Collaborations
+
+### 1. Prof. Abhik Banerjee (TCG CREST)
+
+### 2. Prof. Kingshuk Roy (TCG CREST)
+
+### 3. Prof. Chibueze Amanchukwu (The University of Chicago, USA)
+
+### 4. Prof. Aditi Halder (IIT Mandi)
 
 ---
 

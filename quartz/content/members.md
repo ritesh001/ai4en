@@ -44,6 +44,19 @@ View Ritesh's full [CV](Ritesh_Kumar_CV.pdf) here.
 </div>
 
 ---
+
+## Mentoring philosophy: foster growth mindset
+
+<div class="quote-box quote-box--blue">
+  <img class="quote-box__image" src="./images/LeonardoVinci.webp" alt="Leonardo da Vinci" />
+  <div class="quote-box__content">
+    <p class="quote-box__text">"Poor is the apprentice who does not surpass his Master."</p>
+    <p class="quote-box__author">— Leonardo da Vinci</p>
+  </div>
+</div>
+
+---
+
 ## Graduate Students
 
 ## 1. Payel Santra
@@ -160,7 +173,7 @@ Reading books, solving crosswords
 
 ---
 
-## Interns
+## Interns/Project Assitants/Project Associates
 
 ---
 
@@ -192,6 +205,20 @@ M.Sc. in Physics (Central University of South Bihar, Bihar, India)
 </div>
 
   </div>
+</div>
+
+---
+
+## Academic Family Tree
+
+Academic lineage of the group: the mentors of my Ph.D. and postdoc mentors, followed by current group members.
+
+<div class="ftree">
+<div class="ftree-branches"><div class="ftree-branch"><div class="ftree-kids"><div class="ftree-kid"><div class="ftree-node "><span class="ftree-name">Paula Hammond</span><span class="ftree-sub">Ph.D. advisor · MIT</span></div></div><div class="ftree-kid"><div class="ftree-node "><span class="ftree-name">Zhenan Bao</span><span class="ftree-sub">Postdoc advisor · Stanford</span></div></div></div><div class="ftree-stem"></div><div class="ftree-node "><span class="ftree-name">Chibueze Amanchukwu</span><span class="ftree-sub">Postdoc advisor · UChicago</span></div></div><div class="ftree-branch"><div class="ftree-kids"><div class="ftree-kid"><div class="ftree-node "><span class="ftree-name">Yoshiyuki Kawazoe</span><span class="ftree-sub">Ph.D. advisor · Tohoku Univ.</span></div></div><div class="ftree-kid"><div class="ftree-node "><span class="ftree-name">Chris Van de Walle</span><span class="ftree-sub">Postdoc advisor · UCSB</span></div></div><div class="ftree-kid"><div class="ftree-node "><span class="ftree-name">Boris Yakobson</span><span class="ftree-sub">Postdoc advisor · Rice Univ.</span></div></div></div><div class="ftree-stem"></div><div class="ftree-node "><span class="ftree-name">Abhishek K. Singh</span><span class="ftree-sub">Ph.D. advisor · IISc</span></div></div></div>
+<div class="ftree-stem ftree-stem--join"></div>
+<div class="ftree-node ftree-pi"><span class="ftree-name"><a href="#pi-ritesh-kumar">Ritesh Kumar</a></span><span class="ftree-sub">Ph.D. (IISc) · Postdoc (UChicago) · PI, IE$^2$ Lab</span></div>
+<div class="ftree-stem"></div>
+<div class="ftree-kids"><div class="ftree-kid"><div class="ftree-node "><span class="ftree-name"><a href="#1-payel-santra">Payel Santra</a></span><span class="ftree-sub">Ph.D. student</span></div></div><div class="ftree-kid"><div class="ftree-node "><span class="ftree-name"><a href="#2-rushikesh-k-khandekar">Rushikesh K. Khandekar</a></span><span class="ftree-sub">Ph.D. student</span></div></div><div class="ftree-kid"><div class="ftree-node "><span class="ftree-name"><a href="#1-samanvitha-k-v-shankar">Samanvitha K. V. Shankar</a></span><span class="ftree-sub">Postdoc</span></div></div></div>
 </div>
 
 ---

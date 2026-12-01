@@ -6,14 +6,14 @@ title: "Home"
 
 <div class="blog-entry" id="blog-0">
   <img class="blog-image" src="./images/first_workflow_1.png" alt="workflow-1" />
-  <span class="blog-text"> Modern electrochemical energy devices &ndash; batteries, fuel cells, and electrolyzers &ndash; are governed by phenomena spanning several orders of magnitude in length and time. Molecular interactions determine transport phenomena and interfacial processes, interfacial processes influence reaction kinetics, and these ultimately dictate device performance, lifetime, and safety. Despite decades of progress, connecting these scales into predictive and generalizable frameworks remains a major scientific challenge. Our vision is to bridge these scales through trustworthy AI, scientific theory, and multiscale simulations, enabling a new generation of predictive tools for electrochemical energy research.
+  <span class="blog-text"> Modern electrochemical energy devices &ndash; batteries, fuel cells, and electrolyzers &ndash; are governed by phenomena spanning several orders of magnitude in length and time. Molecular interactions determine transport phenomena and interfacial processes; interfacial processes influence reaction kinetics; and these ultimately dictate device performance, lifetime, and safety. Despite decades of progress, connecting these scales into predictive and generalizable frameworks remains a major scientific challenge. **Our vision is to bridge these scales through trustworthy AI, scientific theory, and multiscale simulations, enabling a new generation of predictive tools for electrochemical energy research.**
  </span>
 </div>
 
 ### Challenge: breaking down silos
 Electrochemical energy systems cannot be understood from a single perspective. Chemists design molecules and materials. Electrochemists study charge-transfer reactions and interfacial phenomena. Materials scientists investigate structure–property relationships. Engineers optimize device architectures and operating conditions. Yet the behavior of a battery or fuel cell emerges from the interaction of all these components simultaneously. A molecular design decision may alter interfacial chemistry, which affects transport processes, which ultimately influences device performance.
 
-At IE$^2$ Lab, we seek to connect these traditionally disparate domains through unified scientific and computational frameworks. Our goal is not merely to predict experimental outcomes, but to uncover the fundamental principles governing electrochemical systems.
+**At IE$^2$ Lab, we seek to integrate these traditionally disparate domains through unified scientific and computational frameworks. Our goal is not merely to predict experimental outcomes at *scale*, but to uncover the fundamental principles governing electrochemical systems.**
 
 ### Our mission
 Scientific discovery has historically advanced through a combination of theory, computation, and experiment. Artificial intelligence introduces a powerful new paradigm, but meaningful progress requires more than fitting data.
@@ -24,7 +24,7 @@ We believe that scientific AI should:
 - Generate interpretable insights rather than black-box predictions
 - Quantify uncertainty and establish trustworthiness
 - Generalize across materials, chemistries, and operating conditions
-- Enable the discovery of new scientific knowledge
+- Enable the discovery of new scientific knowledge at *scale*
 
 Our research, therefore, focuses on developing AI systems that augment scientific reasoning rather than replace it.
 
@@ -84,6 +84,9 @@ Please refer to the [Research](research) page for detailed research philosophy a
 
 ## Recent news & highlights
 
+- [Ritesh](members)'s efforts on AI for electrolyte discovery as a postdoc at the University of Chicago has been higlighted in the [Indian Express](https://indianexpress.com/article/explained/explained-ai/electrolytegpt-ai-india-battery-technology-critical-minerals-10985197/) article. | November 2026
+- [Ritesh](members) delivered invited talks on AI agents for battery data extraction at two conference -- [CARE 2026](publications#pub-27) at TIFR Hyderabad and at [IWSES 2026]() at IIT Indore. | September & December 2026
+- [Ritesh](members) has been selected as Cornell University's AI for Sustainability ([AI4S](publications#pub-27)) Seminar Series Speaker. | September 2026
 - [Rushikesh](members#3-rushikesh-k-khandekar) and [Payel](members#2-payel-santra) join as first graduate students in the IE$^2$ Lab. They will be working on AI model development for electrolyte discovery and multiscale modeling in batteries. | August 2026
 - [Samanvitha](members#4-samanvitha-k-v-shankar) joins as a Postdoc in the IE$^2$ Lab. She has joined our group after graduating from France and will be working on ML force field development for liquid electrolytes. | June 2026
 - [Ritesh](members) contributed to a perspective article on AI agents for catalysis published in [Chem Catalysis](publications#pub-27). | June 2026
@@ -93,7 +96,7 @@ Please refer to the [Research](research) page for detailed research philosophy a
 - [Ritesh](members) contributed to blog post by a [Chemistry World](https://www.chemistryworld.com/news/machine-learning-cuts-complexity-of-computational-calculations-in-catalysis/4023047.article) (published by Royal Society of Chemistry) | March 2026
 - [Ritesh](members) named [2025 Rising Stars in Soft and Biologic Matter](https://mrsec.uchicago.edu/about-us/risingstars2025/), co-sponsored by University of Chicago and University of California San Diego | December 10, 2025
 - [Ritesh](members)'s work on closed loop discovery of liquid electrolytes for anode-free lithium metal batteries has been published in *[Nature Communications](publications#pub-22)*. It was featured in EurekAlert! news release: [New AI model explores massive chemical space with minimal data](https://www.eurekalert.org/news-releases/1104049) | October 30, 2025
-- [Ritesh](members) invited for talk at University of Oxford (ZERO Institute Seminar): [Accelerating liquid electrolyte discovery for next-generation batteries using data-driven techniques](https://zero.ox.ac.uk/events/zero-institute-seminar-accelerating-liquid-electrolyte-discovery-for-next-generation-batteries-using-data-driven-techniques-with-ritesh-kumar/) | September 18, 2025
+- [Ritesh](members) delivered an invited talk at the University of Oxford (ZERO Institute Seminar): [Accelerating liquid electrolyte discovery for next-generation batteries using data-driven techniques](https://zero.ox.ac.uk/events/zero-institute-seminar-accelerating-liquid-electrolyte-discovery-for-next-generation-batteries-using-data-driven-techniques-with-ritesh-kumar/) | September 18, 2025
 
 Please refer to the [News & highlights](news) page for more news and highlights from the lab.
 
@@ -101,7 +104,7 @@ Please refer to the [News & highlights](news) page for more news and highlights 
 
 ## Open positions (Summer 2026)
 
-Thank you for your interest in our research. While we do not have any openings in the lab at this time, we encourage you to monitor future opportunities and reach out again.
+Thank you for your interest in our research. While we do not have any openings in the lab at this time, we encourage you to monitor future opportunities and reach out again. Interested undergraduates and master's students from the greater Kolata area may reach out for short-term projects (prior computational experience not required but sadly there is no provision for remuneration).
 
 ~~We are actively seeking motivated postdocs, graduate students, and interns to join our team. We look for researchers eager to tackle complex challenges and contribute to high-impact work at the frontier of AI and electrochemical energy.~~
 
