@@ -24,7 +24,7 @@ aliases:
 
 ---
 
-## Computational resources
+## Computational allocations
 
 ### In-house
 

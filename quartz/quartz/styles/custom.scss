@@ -219,34 +219,37 @@
 }
 
 /* ── Academic family tree ── */
-.ftree {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  margin: 1rem 0 1.5rem;
-  font-size: 0.85rem;
-}
-.ftree-branches { display: flex; gap: 2.5rem; justify-content: center; flex-wrap: wrap; align-items: flex-start; }
-.ftree-branch { display: flex; flex-direction: column; align-items: center; }
-.ftree-kids { display: flex; gap: 0.8rem; justify-content: center; flex-wrap: wrap; position: relative; }
-.ftree-kid { position: relative; padding-top: 0.9rem; }
-/* vertical tick above each child + horizontal bracket */
+.ftree { display: flex; flex-direction: column; align-items: center; margin: 1rem 0 1.5rem; font-size: 0.8rem; }
+.ftree-branches { display: flex; width: 100%; align-items: stretch; }
+.ftree-branch { display: flex; flex-direction: column; align-items: center; min-width: 0; }
+.ftree-kids { display: flex; justify-content: center; width: 100%; }
+.ftree-kid { position: relative; flex: 1 1 0; min-width: 0; display: flex; justify-content: center; padding: 0.9rem 0.3rem 0; }
 .ftree-kid::before { content: ""; position: absolute; top: 0; left: 50%; height: 0.9rem; border-left: 2px solid var(--lightgray); }
 .ftree-kid::after { content: ""; position: absolute; top: 0; left: 0; right: 0; border-top: 2px solid var(--lightgray); }
 .ftree-kid:first-child::after { left: 50%; }
 .ftree-kid:last-child::after { right: 50%; }
 .ftree-kid:only-child::after { display: none; }
-.ftree-stem { width: 0; height: 1.2rem; border-left: 2px solid var(--lightgray); }
-.ftree-stem--join { height: 1.2rem; }
-.ftree-kids + .ftree-stem { margin-top: 0; }
+/* branch joins the next generation from below */
+.ftree-up { position: relative; padding: 0 0.3rem 0.9rem; }
+.ftree-up::before { content: ""; position: absolute; bottom: 0; left: 50%; height: 0.9rem; border-left: 2px solid var(--lightgray); }
+.ftree-up::after { content: ""; position: absolute; bottom: 0; left: 0; right: 0; border-top: 2px solid var(--lightgray); }
+.ftree-up:first-child::after { left: 50%; }
+.ftree-up:last-child::after { right: 50%; }
+.ftree-stem { width: 0; height: 1rem; border-left: 2px solid var(--lightgray); }
 .ftree-node {
   display: flex; flex-direction: column; align-items: center; text-align: center;
-  padding: 0.5rem 0.8rem; min-width: 9rem;
+  padding: 0.5rem 0.6rem; width: 100%; max-width: 12rem; box-sizing: border-box;
   border: 1px solid var(--lightgray); border-radius: 10px;
   background: var(--light); box-shadow: 0 2px 8px rgba(0,0,0,0.05);
 }
 .ftree-name { font-weight: 600; color: var(--dark); }
-.ftree-name a { color: inherit; }
-.ftree-sub { font-size: 0.75rem; color: var(--gray); }
-.ftree-pi { border-color: var(--secondary); border-width: 2px; }
-@media (max-width: 800px) { .ftree-kid::before, .ftree-kid::after { display: none; } .ftree-kid { padding-top: 0; } }
+.ftree-name a { color: inherit; background: none; }
+.ftree-sub { font-size: 0.72rem; color: var(--gray); }
+.ftree-gs { font-size: 0.7rem; margin-top: 0.15rem; }
+.ftree-pi { max-width: 22rem; border-color: var(--secondary); border-width: 2px; }
+@media (max-width: 800px) {
+  .ftree-branches { flex-direction: column; gap: 1rem; }
+  .ftree-kids { flex-wrap: wrap; }
+  .ftree-kid::before, .ftree-kid::after, .ftree-up::before, .ftree-up::after { display: none; }
+  .ftree-kid { padding-top: 0.3rem; }
+}
