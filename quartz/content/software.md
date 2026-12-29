@@ -1,16 +1,20 @@
 ---
-title: "Software"
+title: "Datasets & software"
 aliases:
   - "software/index"
 ---
 
-## LLMs related
+![IE2 Lab terminal](./images/IE2Lab_terminal.gif)
+
+## Datasets
+
+## Software
 
 ### `AtomBridge`
-- Co-developed **AtomBridge**: Automated conversion of STEM images to crystal structures using LLMs and computer vision ([GitHub](https://github.com/dpalmer-anl/AtomBridge))
+- Automated conversion of STEM images to crystal structures using LLMs and computer vision ([GitHub](https://github.com/dpalmer-anl/AtomBridge))
 
 ### `curAItor-agent`
-- Led development of **curAItor-agent**: Automated scientific data extraction using LLMs and AI agents ([GitHub](https://github.com/ritesh001/curaitor-agent))
+- Automated scientific data extraction using LLMs and AI agents ([GitHub](https://github.com/ritesh001/curaitor-agent))
 
 ## Related Pages
 

@@ -36,4 +36,4 @@ aliases:
 
 - [Research](research)
 - [Publications](publications)
-- [Software](software)
+- [Datasets & software](software)

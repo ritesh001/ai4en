@@ -4,19 +4,22 @@ title: "Home"
 
 ## About IE$^2$ Lab
 
+![IE2 Lab terminal](./images/IE2Lab_terminal.gif)
+
+Modern electrochemical energy devices &ndash; batteries, fuel cells, and electrolyzers &ndash; are governed by phenomena spanning several orders of magnitude in length and time. Molecular interactions determine transport phenomena and interfacial processes; interfacial processes influence reaction kinetics; and these ultimately dictate device performance, lifetime, and safety. Despite decades of progress, connecting these scales into predictive and generalizable frameworks remains a major scientific challenge. **Our vision is to bridge these scales through trustworthy AI, scientific theory, and multiscale simulations, enabling a new generation of predictive tools for electrochemical energy research.**
+
+### Challenge: breaking down silos
+
 <div class="blog-entry" id="blog-0">
   <img class="blog-image" src="./images/IE2Lab_domains.gif" alt="IE2 Lab domains" />
   <div class="blog-text">
 
-Modern electrochemical energy devices &ndash; batteries, fuel cells, and electrolyzers &ndash; are governed by phenomena spanning several orders of magnitude in length and time. Molecular interactions determine transport phenomena and interfacial processes; interfacial processes influence reaction kinetics; and these ultimately dictate device performance, lifetime, and safety. Despite decades of progress, connecting these scales into predictive and generalizable frameworks remains a major scientific challenge. **Our vision is to bridge these scales through trustworthy AI, scientific theory, and multiscale simulations, enabling a new generation of predictive tools for electrochemical energy research.**
-
-  </div>
-</div>
-
-### Challenge: breaking down silos
 Electrochemical energy systems cannot be understood from a single perspective. Chemists design molecules and materials. Electrochemists study charge-transfer reactions and interfacial phenomena. Materials scientists investigate structure–property relationships. Engineers optimize device architectures and operating conditions. Yet the behavior of a battery or fuel cell emerges from the interaction of all these components simultaneously. A molecular design decision may alter interfacial chemistry, which affects transport processes, which ultimately influences device performance.
 
 **At IE$^2$ Lab, we seek to integrate these traditionally disparate domains through unified scientific and computational frameworks. Our goal is not merely to predict experimental outcomes at *scale*, but to uncover the fundamental principles governing electrochemical systems.**
+
+  </div>
+</div>
 
 ### Our mission
 Scientific discovery has historically advanced through a combination of theory, computation, and experiment. Artificial intelligence introduces a powerful new paradigm, but meaningful progress requires more than fitting data.
@@ -139,7 +142,7 @@ If you are interested in collaborating with us, please feel free to reach out vi
 - [Members](members)
 - [Research](research)
 - [Publications](publications)
-- [Software](software)
+- [Datasets & software](software)
 - [Teaching](teaching)
 - [Funding & resources](funding)
 - [Fun & recreation](fun)

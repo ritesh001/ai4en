@@ -36,21 +36,25 @@ We also strive to deliver tangible impact through development of open-source sof
 ---
 
 **Note:**
-Refer [Software](software) page for implementation of some of our research projects.
+Refer [Datasets & software](software) page for implementation of some of our research projects.
 
 ---
 
 ## Collaborations
 
 ### 1. Prof. Abhik Banerjee (TCG CREST)
-Electrolyte design and discovery for lithium metal batteries.
+Electrolyte design and discovery for lithium metal batteries.  
+**Publications**: Coming soon!
 
 ### 2. Prof. Kingshuk Roy (TCG CREST)
-Electrolyte design and discovery for sodium metal and zinc-ion batteries.
+Electrolyte design and discovery for sodium metal and zinc-ion batteries.  
+**Publications**: [Solvation-to-Interface Observables for Sodium Metal Reversibility](publications#pub-28) (*Energy Environ. Sci.*, 2027)
 
 ### 3. Prof. Chibueze Amanchukwu (The University of Chicago, USA)
+**Publications**: Coming soon!
 
 ### 4. Prof. Aditi Halder (IIT Mandi)
+**Publications**: Coming soon!
 
 ---
 
@@ -58,4 +62,4 @@ Electrolyte design and discovery for sodium metal and zinc-ion batteries.
 
 - [Members](members)
 - [Publications](publications)
-- [Software](software)
+- [Datasets & software](software)
