@@ -16,7 +16,11 @@ aliases:
 
 ## Peer-reviewed articles
 
-1. Coming soon!
+### 2027
+<div class="pub-entry" id="pub-28">
+  <img class="pub-thumb" src="./images/placeholder_28.jpg" alt="Pub 28 thumbnail" />
+  <span class="pub-text">28. S. Ghosh, M. A. Faisal, D. Gupta, A. Rana, A. Khaund, <strong>R. Kumar</strong>, Renjitha S., J. Nguyen, T. Karmakar, J. E. Dick, K. Roy. “Solvation-to-Interface Observables for Sodium Metal Reversibility.” <em>Energy Environ. Sci.</em> (2027). <a href="https://doi.org/10.1039/D6EE08371D">DOI</a> </span>
+</div>
 
 ---
 

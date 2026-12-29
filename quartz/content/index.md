@@ -5,9 +5,12 @@ title: "Home"
 ## About IE$^2$ Lab
 
 <div class="blog-entry" id="blog-0">
-  <img class="blog-image" src="./images/first_workflow_1.png" alt="workflow-1" />
-  <span class="blog-text"> Modern electrochemical energy devices &ndash; batteries, fuel cells, and electrolyzers &ndash; are governed by phenomena spanning several orders of magnitude in length and time. Molecular interactions determine transport phenomena and interfacial processes; interfacial processes influence reaction kinetics; and these ultimately dictate device performance, lifetime, and safety. Despite decades of progress, connecting these scales into predictive and generalizable frameworks remains a major scientific challenge. **Our vision is to bridge these scales through trustworthy AI, scientific theory, and multiscale simulations, enabling a new generation of predictive tools for electrochemical energy research.**
- </span>
+  <img class="blog-image" src="./images/IE2Lab_domains.gif" alt="IE2 Lab domains" />
+  <div class="blog-text">
+
+Modern electrochemical energy devices &ndash; batteries, fuel cells, and electrolyzers &ndash; are governed by phenomena spanning several orders of magnitude in length and time. Molecular interactions determine transport phenomena and interfacial processes; interfacial processes influence reaction kinetics; and these ultimately dictate device performance, lifetime, and safety. Despite decades of progress, connecting these scales into predictive and generalizable frameworks remains a major scientific challenge. **Our vision is to bridge these scales through trustworthy AI, scientific theory, and multiscale simulations, enabling a new generation of predictive tools for electrochemical energy research.**
+
+  </div>
 </div>
 
 ### Challenge: breaking down silos
@@ -84,6 +87,7 @@ Please refer to the [Research](research) page for detailed research philosophy a
 
 ## Recent news & highlights
 
+- IE2Lab's first (collaborative) paper is published in the [Energy and Energy Environmental Science](publications#pub-28)! A good way to end the year on a high! It was a collaborative work with Dr. Kingshuk Roy's team (TCG CREST) on elucidating descriptors for efficient sodium metal battery electrolytes.
 - [Ritesh](members)'s efforts on AI for electrolyte discovery as a postdoc at the University of Chicago has been higlighted in the [Indian Express](https://indianexpress.com/article/explained/explained-ai/electrolytegpt-ai-india-battery-technology-critical-minerals-10985197/) article. | November 2026
 - [Ritesh](members) delivered invited talks on AI agents for battery data extraction at two conference -- [CARE 2026](publications#pub-27) at TIFR Hyderabad and at [IWSES 2026]() at IIT Indore. | September & December 2026
 - [Ritesh](members) has been selected as Cornell University's AI for Sustainability ([AI4S](publications#pub-27)) Seminar Series Speaker. | September 2026

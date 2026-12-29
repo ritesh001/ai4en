@@ -4,11 +4,22 @@ aliases:
   - "news/index"
 ---
 
+## 2027
+
+
+
 ## 2026
 
 ### November 2026
 
-- [Ritesh](members)'s efforts on AI for electrolyte discovery as a postdoc at the University of Chicago has been higlighted in the [Indian Express](https://indianexpress.com/article/explained/explained-ai/electrolytegpt-ai-india-battery-technology-critical-minerals-10985197/) article.
+<div class="blog-entry" id="blog-2">
+  <img class="blog-image" src="./images/IE_EGPT.jpeg" alt="Indian Express ElectrolyteGPT article" />
+  <div class="blog-text">
+
+[Ritesh](members)'s efforts on AI for electrolyte discovery as a postdoc at the University of Chicago has been higlighted in the [Indian Express](https://indianexpress.com/article/explained/explained-ai/electrolytegpt-ai-india-battery-technology-critical-minerals-10985197/) article.
+
+  </div>
+</div>
 
 ### September 2026
 

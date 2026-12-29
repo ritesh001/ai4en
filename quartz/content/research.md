@@ -43,8 +43,10 @@ Refer [Software](software) page for implementation of some of our research proje
 ## Collaborations
 
 ### 1. Prof. Abhik Banerjee (TCG CREST)
+Electrolyte design and discovery for lithium metal batteries.
 
 ### 2. Prof. Kingshuk Roy (TCG CREST)
+Electrolyte design and discovery for sodium metal and zinc-ion batteries.
 
 ### 3. Prof. Chibueze Amanchukwu (The University of Chicago, USA)
 
